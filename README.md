@@ -1,1 +1,0 @@
-# 1ejercicioQuitoECU_sa_sbm2025oiq1ef
